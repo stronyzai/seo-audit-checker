@@ -25,3 +25,26 @@ Narzędzie sprawdza status odpowiedzi HTTP, długość tagu Title, poprawność 
    ```bash
    git clone https://github.com/stronyzai/seo-audit-checker.git
    cd seo-audit-checker
+   ```
+
+2. Uruchom audyt dla swojej domeny:
+   ```bash
+   python3 audit.py https://twoja-domena.pl
+   ```
+
+Domyślnie uruchomienie bez parametru przeprowadza test dla przykładowego adresu.
+
+## Licencja
+
+Projekt udostępniony na licencji MIT. Możesz swobodnie modyfikować i integrować kod we własnych projektach.
+
+## O autorze
+
+Narzędzie stworzone i rozwijane przez pracownię **[StronyzAI.pl](https://stronyzai.pl)**.
+
+Zajmujemy się projektowaniem nowoczesnych, szybkich stron internetowych w React oraz pozycjonowaniem firm w wyszukiwarce Google:
+- **[Pozycjonowanie stron www i audyty SEO](https://stronyzai.pl/pozycjonowanie-stron-tarnobrzeg)**: audyty techniczne, optymalizacja on-page i strategia widoczności lokalnej.
+- **[Pozycjonowanie wizytówki Google](https://stronyzai.pl/pozycjonowanie-wizytowki-google)**: optymalizacja Profilu Firmy w Google i widoczność w Mapach.
+- **[Efekty SEO i case studies](https://stronyzai.pl/efekty-seo)**: sprawdzone wyniki i realne wzrosty ruchu organicznego.
+
+Więcej poradników i analiz znajdziesz w sekcji **[Poradniki SEO i stron internetowych](https://stronyzai.pl/poradniki)**.
